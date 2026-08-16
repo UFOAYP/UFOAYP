@@ -1,0 +1,18 @@
+-- [[ Katana & Knife Duel Helper ]] --
+local Services = {
+    Players = game:GetService("Players"),
+    StarterGui = game:GetService("StarterGui")
+}
+
+-- แจ้งเตือนเมื่อสคริปต์ทำงาน
+Services.StarterGui:SetCore("SendNotification", {
+    Title = "Knife Duel Loaded",
+    Text = "เปิดใช้งานสคริปต์ดวลมีดเรียบร้อย!",
+    Duration = 3
+})
+
+-- ดึง Mobile Shift Lock เพื่อให้หมุนมุมกล้องเล็งมีดง่ายขึ้น
+loadstring(game:HttpGet('https://folv.org/scripts/shiftlock.lua'))()
+
+-- ดึงระบบ Infinite Yield คำสั่งเสริม
+loadstring(game:HttpGet('https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source'))()
